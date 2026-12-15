@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./profile-heading.svg" width="500" alt="Kushal Budhathoki">
-</p>
+<h1 align="center">Kushal Budhathoki</h1>
 
 <p align="center">
   <strong>Software Developer · IT Enthusiast</strong>
@@ -12,6 +10,6 @@
 
 <p align="center">
   <a href="https://kushalbudhathoki.com.np/">
-    <strong>Visit my portfolio ↗</strong>
+    <strong>Explore my portfolio ↗</strong>
   </a>
 </p>
