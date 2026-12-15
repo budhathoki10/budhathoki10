@@ -1,15 +1,17 @@
-<h1 align="center">Kushal Budhathoki</h1>
-
 <p align="center">
-  Software Developer · IT enthusiast
+  <img src="./profile-heading.svg" width="500" alt="Kushal Budhathoki">
 </p>
 
 <p align="center">
-  Software engineering, backend systems and interactive experiences.
+  <strong>Software Developer · IT Enthusiast</strong>
+</p>
+
+<p align="center">
+  Building software, exploring AI and creating interactive experiences.
 </p>
 
 <p align="center">
   <a href="https://kushalbudhathoki.com.np/">
-    <strong>Explore my portfolio ↗</strong>
+    <strong>Visit my portfolio ↗</strong>
   </a>
 </p>
